@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-11-30T18:18:41.975Z",
+  "generated": "2026-12-02T01:08:44.350Z",
   "count": 8630,
   "risk_counts": {
     "low": 3077,
@@ -126614,7 +126614,7 @@
         "OWNERNME1": "VILLAGE OF GROVEPORT",
         "CLASSCD": "640",
         "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY MUNICIPALS",
-        "SITEADDRESS": "WIRT RD",
+        "SITEADDRESS": "640 WIRT RD",
         "ACRES": 0.07620075,
         "TOTVALUEBASE": 17300,
         "SALEDATE": -17175600000,
