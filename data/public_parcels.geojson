@@ -1,11 +1,11 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-02T01:08:44.350Z",
-  "count": 8630,
+  "generated": "2026-12-03T06:10:37.397Z",
+  "count": 8627,
   "risk_counts": {
-    "low": 3077,
+    "low": 3073,
     "med": 4988,
-    "avoid": 565,
+    "avoid": 566,
     "high": 0
   },
   "features": [
@@ -216877,13 +216877,13 @@
       },
       "properties": {
         "PARCELID": "010-001689",
-        "OWNERNME1": "KELTON HOUSE PROPERTIES LLC",
+        "OWNERNME1": "THE JUNIOR LEAGUE OF COLUMBUS INCORPORATED",
         "CLASSCD": "680",
         "CLASSDSCRP": "CHARIT EXEMT HOSP HOMS AGED ETC,PRIV",
         "SITEADDRESS": "583 FRANKLIN AVE",
         "ACRES": 0.06412148,
         "TOTVALUEBASE": 247500,
-        "SALEDATE": 1505451600000,
+        "SALEDATE": 1796187600000,
         "ZIPCD": "43215",
         "class_label": "Other Exempt",
         "class_color": "#9ca3af",
@@ -216926,13 +216926,13 @@
       },
       "properties": {
         "PARCELID": "010-026068",
-        "OWNERNME1": "KELTON HOUSE PROPERTIES LLC",
+        "OWNERNME1": "THE JUNIOR LEAGUE OF COLUMBUS INCORPORATED",
         "CLASSCD": "680",
         "CLASSDSCRP": "CHARIT EXEMT HOSP HOMS AGED ETC,PRIV",
         "SITEADDRESS": "583 FRANKLIN AVE",
         "ACRES": 0.06487074,
         "TOTVALUEBASE": 297200,
-        "SALEDATE": 1505451600000,
+        "SALEDATE": 1796187600000,
         "ZIPCD": "43215",
         "class_label": "Other Exempt",
         "class_color": "#9ca3af",
@@ -216971,13 +216971,13 @@
       },
       "properties": {
         "PARCELID": "010-026069",
-        "OWNERNME1": "KELTON HOUSE PROPERTIES LLC",
+        "OWNERNME1": "THE JUNIOR LEAGUE OF COLUMBUS INCORPORATED",
         "CLASSCD": "680",
         "CLASSDSCRP": "CHARIT EXEMT HOSP HOMS AGED ETC,PRIV",
         "SITEADDRESS": "587 FRANKLIN AVE",
         "ACRES": 0.06744045,
         "TOTVALUEBASE": 83100,
-        "SALEDATE": 1505451600000,
+        "SALEDATE": 1796187600000,
         "ZIPCD": "43215",
         "class_label": "Other Exempt",
         "class_color": "#9ca3af",
@@ -217024,13 +217024,13 @@
       },
       "properties": {
         "PARCELID": "010-026070",
-        "OWNERNME1": "KELTON HOUSE PROPERTIES LLC",
+        "OWNERNME1": "THE JUNIOR LEAGUE OF COLUMBUS INCORPORATED",
         "CLASSCD": "680",
         "CLASSDSCRP": "CHARIT EXEMT HOSP HOMS AGED ETC,PRIV",
         "SITEADDRESS": "586 E TOWN ST",
         "ACRES": 0.47627281,
         "TOTVALUEBASE": 1072900,
-        "SALEDATE": 1505451600000,
+        "SALEDATE": 1796187600000,
         "ZIPCD": "43215",
         "class_label": "Other Exempt",
         "class_color": "#9ca3af",
@@ -595239,10 +595239,10 @@
         "OWNERNME1": "BOARD OF TRUSTEES JEFFERSON TOWNSHIP FRANKLIN COUNTY OHIO",
         "CLASSCD": "630",
         "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY TOWNSHIP",
-        "SITEADDRESS": "CLARK STATE RD",
+        "SITEADDRESS": "",
         "ACRES": 9.81026691,
         "TOTVALUEBASE": 49000,
-        "SALEDATE": 1609390800000,
+        "SALEDATE": 1796101200000,
         "ZIPCD": "43054",
         "class_label": "Township",
         "class_color": "#a78bfa",
@@ -763316,59 +763316,6 @@
         "coordinates": [
           [
             [
-              -82.96332326644705,
-              39.98392705932585
-            ],
-            [
-              -82.96332152287395,
-              39.983950365839775
-            ],
-            [
-              -82.9636595765889,
-              39.98396301349399
-            ],
-            [
-              -82.96366129103991,
-              39.98394202624525
-            ],
-            [
-              -82.96366326735327,
-              39.983917822666754
-            ],
-            [
-              -82.96332498207207,
-              39.98390412668883
-            ],
-            [
-              -82.96332326644705,
-              39.98392705932585
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "PARCELID": "010-018662",
-        "OWNERNME1": "HABITAT FOR HUMANITY MID-OHIO",
-        "CLASSCD": "640",
-        "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY MUNICIPALS",
-        "SITEADDRESS": "BASSETT AVE",
-        "ACRES": 0.03633903,
-        "TOTVALUEBASE": 7800,
-        "SALEDATE": 1770354000000,
-        "ZIPCD": "43219",
-        "class_label": "Municipal",
-        "class_color": "#3fb950",
-        "risk": "low",
-        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=010-018662"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               -82.96648553726389,
               40.01065357530447
             ],
@@ -763563,165 +763510,6 @@
         "class_color": "#3fb950",
         "risk": "low",
         "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=010-066878"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -82.963307909061,
-              39.98412434992354
-            ],
-            [
-              -82.96330623655815,
-              39.98414585036616
-            ],
-            [
-              -82.96364473737805,
-              39.98415886106163
-            ],
-            [
-              -82.96364635764033,
-              39.98413761840406
-            ],
-            [
-              -82.96364815009957,
-              39.984114109048726
-            ],
-            [
-              -82.96330971743775,
-              39.98410110349859
-            ],
-            [
-              -82.963307909061,
-              39.98412434992354
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "PARCELID": "010-013686",
-        "OWNERNME1": "HABITAT FOR HUMANITY MID-OHIO",
-        "CLASSCD": "640",
-        "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY MUNICIPALS",
-        "SITEADDRESS": "851 BASSETT AVE",
-        "ACRES": 0.03559937,
-        "TOTVALUEBASE": 11100,
-        "SALEDATE": 1770699600000,
-        "ZIPCD": "43219",
-        "class_label": "Municipal",
-        "class_color": "#3fb950",
-        "risk": "low",
-        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=010-013686"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -82.9633356335234,
-              39.98376188663582
-            ],
-            [
-              -82.96333401767907,
-              39.983783453505616
-            ],
-            [
-              -82.96367310150842,
-              39.98379724717341
-            ],
-            [
-              -82.96367486223005,
-              39.98377565090578
-            ],
-            [
-              -82.96367679155938,
-              39.98375212749657
-            ],
-            [
-              -82.96333735486793,
-              39.983738935061155
-            ],
-            [
-              -82.9633356335234,
-              39.98376188663582
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "PARCELID": "010-050000",
-        "OWNERNME1": "HABITAT FOR HUMANITY MID-OHIO",
-        "CLASSCD": "640",
-        "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY MUNICIPALS",
-        "SITEADDRESS": "839 BASSETT AVE",
-        "ACRES": 0.03574424,
-        "TOTVALUEBASE": 7800,
-        "SALEDATE": 1770699600000,
-        "ZIPCD": "43219",
-        "class_label": "Municipal",
-        "class_color": "#3fb950",
-        "risk": "low",
-        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=010-050000"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -82.92302571421324,
-              39.97029502900993
-            ],
-            [
-              -82.92281999693607,
-              39.97031753894552
-            ],
-            [
-              -82.92277334115296,
-              39.97086355834245
-            ],
-            [
-              -82.92297480100628,
-              39.97084173392306
-            ],
-            [
-              -82.92317876059111,
-              39.97081963715525
-            ],
-            [
-              -82.9232253823992,
-              39.97027317998603
-            ],
-            [
-              -82.92302571421324,
-              39.97029502900993
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "PARCELID": "010-089745",
-        "OWNERNME1": "THE FLATS ON BROAD AND GOULD LLC",
-        "CLASSCD": "640",
-        "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY MUNICIPALS",
-        "SITEADDRESS": "E BROAD ST",
-        "ACRES": 0.5142262,
-        "TOTVALUEBASE": 126000,
-        "SALEDATE": 1784178000000,
-        "ZIPCD": "43209",
-        "class_label": "Municipal",
-        "class_color": "#3fb950",
-        "risk": "low",
-        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=010-089745"
       }
     },
     {
@@ -766457,6 +766245,143 @@
         "coordinates": [
           [
             [
+              -83.04757206910746,
+              39.988496868449836
+            ],
+            [
+              -83.04831550213171,
+              39.98852881620939
+            ],
+            [
+              -83.0487560135626,
+              39.988547697820536
+            ],
+            [
+              -83.0487650649431,
+              39.988423124056574
+            ],
+            [
+              -83.04877336134248,
+              39.98830880947476
+            ],
+            [
+              -83.04878158191033,
+              39.98819586692637
+            ],
+            [
+              -83.04878999184882,
+              39.988080665567
+            ],
+            [
+              -83.04884683814666,
+              39.98729954110476
+            ],
+            [
+              -83.04885504122284,
+              39.98718678592572
+            ],
+            [
+              -83.04885802328559,
+              39.987145876320554
+            ],
+            [
+              -83.04887432222823,
+              39.9869219245631
+            ],
+            [
+              -83.04888243080258,
+              39.986810556804414
+            ],
+            [
+              -83.04889068754584,
+              39.98669705111293
+            ],
+            [
+              -83.04893149325224,
+              39.986136349914254
+            ],
+            [
+              -83.0489314975155,
+              39.98613629675615
+            ],
+            [
+              -83.04895824491389,
+              39.985768693270764
+            ],
+            [
+              -83.04898588813302,
+              39.98538884754578
+            ],
+            [
+              -83.04781639423896,
+              39.98533940779411
+            ],
+            [
+              -83.04761684545689,
+              39.98791822764009
+            ],
+            [
+              -83.0476168400785,
+              39.98791828800847
+            ],
+            [
+              -83.04760815340184,
+              39.98803056257131
+            ],
+            [
+              -83.04759949510722,
+              39.988142430805
+            ],
+            [
+              -83.04759949094932,
+              39.988142497472246
+            ],
+            [
+              -83.04759081582476,
+              39.988254610754964
+            ],
+            [
+              -83.04759081052443,
+              39.988254681030085
+            ],
+            [
+              -83.04758196309936,
+              39.988369002595086
+            ],
+            [
+              -83.04757354410326,
+              39.98847781830756
+            ],
+            [
+              -83.04757206910746,
+              39.988496868449836
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "PARCELID": "035-002858",
+        "OWNERNME1": "BOARD OF EDUCATION OF THE GRANDVIEW HEIGHTS CITY SCHOOL DISTRICT",
+        "CLASSCD": "650",
+        "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY BD OF EDUC.",
+        "SITEADDRESS": "1587 W THIRD AVE",
+        "ACRES": 8.73642582,
+        "TOTVALUEBASE": 6093500,
+        "SALEDATE": 1776920400000,
+        "ZIPCD": null,
+        "class_label": "School District",
+        "class_color": "#f85149",
+        "risk": "avoid",
+        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=035-002858"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               -82.92662375567134,
               40.12987840588723
             ],
@@ -768725,12 +768650,12 @@
         "coordinates": [
           [
             [
-              -83.01070584291035,
-              39.9382887630331
+              -83.01070582779563,
+              39.938289094541716
             ],
             [
-              -83.01308682293067,
-              39.938349034880865
+              -83.01308655422055,
+              39.93835479487564
             ],
             [
               -83.01304205689132,
@@ -768761,8 +768686,12 @@
               39.93523668191685
             ],
             [
-              -83.01070584291035,
-              39.9382887630331
+              -83.01119375666306,
+              39.93525523141999
+            ],
+            [
+              -83.01070582779563,
+              39.938289094541716
             ]
           ]
         ]
@@ -768773,7 +768702,7 @@
         "CLASSCD": "660",
         "CLASSDSCRP": "EXEMPT PROPERTY OWNED PARK DIST.PUB",
         "SITEADDRESS": "1100 HARMON AV",
-        "ACRES": 19.66351305,
+        "ACRES": 19.68001341,
         "TOTVALUEBASE": null,
         "SALEDATE": null,
         "ZIPCD": null,
