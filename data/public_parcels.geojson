@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-04T14:17:27.132Z",
+  "generated": "2026-12-05T15:11:09.138Z",
   "count": 8627,
   "risk_counts": {
     "low": 3073,
@@ -772456,7 +772456,7 @@
       },
       "properties": {
         "PARCELID": "010-352004",
-        "OWNERNME1": "COLUMBUS STATE COMMUNITY PARTNERS LLC",
+        "OWNERNME1": "CSCP OPPORTUNITY POINTE GROUND LESSOR LLC",
         "CLASSCD": "670",
         "CLASSDSCRP": "EXEMPT PROP OWNED COL-ACAD-PRI SCHOO",
         "SITEADDRESS": "0 CLEVELAND AVE",
@@ -772865,7 +772865,7 @@
       },
       "properties": {
         "PARCELID": "010-352003",
-        "OWNERNME1": "COLUMBUS STATE COMMUNITY PARTNERS LLC",
+        "OWNERNME1": "CSCP OPPORTUNITY POINTE GROUND LESSOR LLC",
         "CLASSCD": "670",
         "CLASSDSCRP": "EXEMPT PROP OWNED COL-ACAD-PRI SCHOO",
         "SITEADDRESS": "0 SPRING ST",
@@ -773030,7 +773030,7 @@
       },
       "properties": {
         "PARCELID": "010-352005",
-        "OWNERNME1": "COLUMBUS STATE COMMUNITY PARTNERS LLC",
+        "OWNERNME1": "CSCP OPPORTUNITY POINTE GROUND LESSOR LLC",
         "CLASSCD": "670",
         "CLASSDSCRP": "EXEMPT PROP OWNED COL-ACAD-PRI SCHOO",
         "SITEADDRESS": "0 LONG ST",
