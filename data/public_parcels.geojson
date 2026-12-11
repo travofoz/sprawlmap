@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-10T21:56:16.465Z",
-  "count": 8579,
+  "generated": "2026-12-11T22:50:07.044Z",
+  "count": 8580,
   "risk_counts": {
     "low": 3073,
-    "med": 4940,
+    "med": 4941,
     "avoid": 566,
     "high": 0
   },
@@ -68006,6 +68006,135 @@
         "class_color": "#f85149",
         "risk": "avoid",
         "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=010-077326"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -83.11111050972359,
+              39.93581269289541
+            ],
+            [
+              -83.1110626479036,
+              39.93595927626846
+            ],
+            [
+              -83.11101919280055,
+              39.93609236178455
+            ],
+            [
+              -83.11098921133564,
+              39.936184187809765
+            ],
+            [
+              -83.11109243651644,
+              39.93620286760627
+            ],
+            [
+              -83.11214208246304,
+              39.9363894058906
+            ],
+            [
+              -83.11233691672342,
+              39.936143959720994
+            ],
+            [
+              -83.11251748765305,
+              39.93591647582635
+            ],
+            [
+              -83.11254479003063,
+              39.935880239652086
+            ],
+            [
+              -83.11256933255908,
+              39.93584208019136
+            ],
+            [
+              -83.11259098032419,
+              39.93580220721288
+            ],
+            [
+              -83.112811507883,
+              39.935413428057394
+            ],
+            [
+              -83.1128153532579,
+              39.93540296577702
+            ],
+            [
+              -83.11281753778728,
+              39.935392035358454
+            ],
+            [
+              -83.11281800911887,
+              39.935380898749216
+            ],
+            [
+              -83.1128167559572,
+              39.93536982283821
+            ],
+            [
+              -83.1128138083343,
+              39.93535907305971
+            ],
+            [
+              -83.11280923688996,
+              39.93534890703219
+            ],
+            [
+              -83.11280315117887,
+              39.93533956838458
+            ],
+            [
+              -83.11235560517831,
+              39.93525612434452
+            ],
+            [
+              -83.11214443930325,
+              39.935228562828826
+            ],
+            [
+              -83.11215459413616,
+              39.93519580571249
+            ],
+            [
+              -83.11135901096903,
+              39.935051603473546
+            ],
+            [
+              -83.11125777161676,
+              39.93536167502117
+            ],
+            [
+              -83.11117165343946,
+              39.93562542652172
+            ],
+            [
+              -83.11111050972359,
+              39.93581269289541
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "PARCELID": "010-121726",
+        "OWNERNME1": "UNIFIED INVESTMENT CORP",
+        "CLASSCD": "670",
+        "CLASSDSCRP": "EXEMPT PROP OWNED COL-ACAD-PRI SCHOO",
+        "SITEADDRESS": "4330 CLIME RD NORTH",
+        "ACRES": 3.75720642,
+        "TOTVALUEBASE": 2143400,
+        "SALEDATE": 1578632400000,
+        "ZIPCD": "43228",
+        "class_label": "Religious/Charity",
+        "class_color": "#6b7280",
+        "risk": "med",
+        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=010-121726"
       }
     },
     {
@@ -215490,59 +215619,6 @@
         "class_color": "#9ca3af",
         "risk": "med",
         "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=010-028806"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -82.98080728989926,
-              39.96393200702351
-            ],
-            [
-              -82.9806404343178,
-              39.96395189602628
-            ],
-            [
-              -82.98071632845237,
-              39.9643581259907
-            ],
-            [
-              -82.98089187269201,
-              39.9643372934257
-            ],
-            [
-              -82.98092595563513,
-              39.96433324853034
-            ],
-            [
-              -82.98084824683121,
-              39.96392712610115
-            ],
-            [
-              -82.98080728989926,
-              39.96393200702351
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "PARCELID": "010-031790",
-        "OWNERNME1": "741 EAST BROAD STREET LLC",
-        "CLASSCD": "680",
-        "CLASSDSCRP": "CHARIT EXEMT HOSP HOMS AGED ETC,PRIV",
-        "SITEADDRESS": "741 E BROAD ST",
-        "ACRES": 0.20319679,
-        "TOTVALUEBASE": 545700,
-        "SALEDATE": 1710306000000,
-        "ZIPCD": "43205",
-        "class_label": "Other Exempt",
-        "class_color": "#9ca3af",
-        "risk": "med",
-        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=010-031790"
       }
     },
     {
@@ -500799,13 +500875,13 @@
       },
       "properties": {
         "PARCELID": "520-164561",
-        "OWNERNME1": "DICKINSON WRIGHT PLLC",
+        "OWNERNME1": "COLUMBUS REGIONAL AIRPORT AUTHORITY",
         "CLASSCD": "620",
         "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY COUNTIES",
         "SITEADDRESS": "GOSHEN LN",
         "ACRES": 11.62428371,
         "TOTVALUEBASE": 1039500,
-        "SALEDATE": 1794546000000,
+        "SALEDATE": 1796878800000,
         "ZIPCD": "43219",
         "class_label": "Franklin County",
         "class_color": "#8b5cf6",
@@ -585109,51 +585185,6 @@
         "class_color": "#a78bfa",
         "risk": "med",
         "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=170-001518"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -82.81091350329073,
-              40.02988136812779
-            ],
-            [
-              -82.81087582334412,
-              40.030468096528246
-            ],
-            [
-              -82.81161047478184,
-              40.03050100215355
-            ],
-            [
-              -82.81165390546691,
-              40.029913982660105
-            ],
-            [
-              -82.81091350329073,
-              40.02988136812779
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "PARCELID": "170-002445",
-        "OWNERNME1": "ANDERSON JULIE TTEE",
-        "CLASSCD": "620",
-        "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY COUNTIES",
-        "SITEADDRESS": "6820 HAVENS RD",
-        "ACRES": 1.0167892,
-        "TOTVALUEBASE": 84200,
-        "SALEDATE": 1794805200000,
-        "ZIPCD": "43004",
-        "class_label": "Franklin County",
-        "class_color": "#8b5cf6",
-        "risk": "med",
-        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=170-002445"
       }
     },
     {
@@ -770196,6 +770227,96 @@
         "class_color": "#9ca3af",
         "risk": "med",
         "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=530-272812"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -82.81087582334412,
+              40.030468096528246
+            ],
+            [
+              -82.81124617692772,
+              40.03048468509082
+            ],
+            [
+              -82.81128566411645,
+              40.02989776174643
+            ],
+            [
+              -82.81091350329073,
+              40.02988136812779
+            ],
+            [
+              -82.81087582334412,
+              40.030468096528246
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "PARCELID": "170-005352",
+        "OWNERNME1": "EZZO ALLISON",
+        "CLASSCD": "620",
+        "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY COUNTIES",
+        "SITEADDRESS": "HAVENS RD",
+        "ACRES": 0.51171464,
+        "TOTVALUEBASE": null,
+        "SALEDATE": null,
+        "ZIPCD": null,
+        "class_label": "Franklin County",
+        "class_color": "#8b5cf6",
+        "risk": "med",
+        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=170-005352"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -82.81124617692772,
+              40.03048468509082
+            ],
+            [
+              -82.81161047478184,
+              40.03050100215355
+            ],
+            [
+              -82.81165390546691,
+              40.029913982660105
+            ],
+            [
+              -82.81128566411645,
+              40.02989776174643
+            ],
+            [
+              -82.81124617692772,
+              40.03048468509082
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "PARCELID": "170-002445",
+        "OWNERNME1": "ANDERSON JULIE TTEE",
+        "CLASSCD": "620",
+        "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY COUNTIES",
+        "SITEADDRESS": "6820 HAVENS RD",
+        "ACRES": 0.50507476,
+        "TOTVALUEBASE": 84200,
+        "SALEDATE": 1794805200000,
+        "ZIPCD": "43004",
+        "class_label": "Franklin County",
+        "class_color": "#8b5cf6",
+        "risk": "med",
+        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=170-002445"
       }
     }
   ]
