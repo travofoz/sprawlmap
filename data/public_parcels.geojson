@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-15T00:27:31.508Z",
+  "generated": "2026-12-16T01:53:02.387Z",
   "count": 8580,
   "risk_counts": {
     "low": 3073,
@@ -500881,7 +500881,7 @@
         "SITEADDRESS": "GOSHEN LN",
         "ACRES": 11.62428371,
         "TOTVALUEBASE": 1039500,
-        "SALEDATE": 1796878800000,
+        "SALEDATE": 1797224400000,
         "ZIPCD": "43219",
         "class_label": "Franklin County",
         "class_color": "#8b5cf6",
@@ -768882,7 +768882,7 @@
         "OWNERNME1": "GVX APARTMENTS III LLC",
         "CLASSCD": "620",
         "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY COUNTIES",
-        "SITEADDRESS": "DUBLIN RD",
+        "SITEADDRESS": "730 CARRARA DR W",
         "ACRES": 6.17298393,
         "TOTVALUEBASE": null,
         "SALEDATE": null,
