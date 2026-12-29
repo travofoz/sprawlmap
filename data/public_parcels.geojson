@@ -1,10 +1,10 @@
 {
   "type": "FeatureCollection",
-  "generated": "2026-12-28T15:32:16.565Z",
-  "count": 8596,
+  "generated": "2026-12-29T14:30:48.816Z",
+  "count": 8595,
   "risk_counts": {
     "low": 3077,
-    "med": 4951,
+    "med": 4950,
     "avoid": 568,
     "high": 0
   },
@@ -770913,51 +770913,6 @@
         "class_color": "#8b5cf6",
         "risk": "med",
         "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=170-005352"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -82.81124617692772,
-              40.03048468509082
-            ],
-            [
-              -82.81161047478184,
-              40.03050100215355
-            ],
-            [
-              -82.81165390546691,
-              40.029913982660105
-            ],
-            [
-              -82.81128566411645,
-              40.02989776174643
-            ],
-            [
-              -82.81124617692772,
-              40.03048468509082
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "PARCELID": "170-002445",
-        "OWNERNME1": "ANDERSON JULIE TR",
-        "CLASSCD": "620",
-        "CLASSDSCRP": "EXEMPT PROPERTY OWNED BY COUNTIES",
-        "SITEADDRESS": "6820 HAVENS RD",
-        "ACRES": 0.50507476,
-        "TOTVALUEBASE": 84200,
-        "SALEDATE": 1797483600000,
-        "ZIPCD": "43004",
-        "class_label": "Franklin County",
-        "class_color": "#8b5cf6",
-        "risk": "med",
-        "property_card": "https://property.franklincountyauditor.com/_web/propertycard/propertycard.aspx?pin=170-002445"
       }
     },
     {
